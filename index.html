@@ -138,7 +138,7 @@
         <header>
             <div class="logo">TACTILE</div>
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last updated: October 12, 2026</p>
+            <p class="last-updated">Last updated: November 26, 2026 (Tactile 1.14.0)</p>
         </header>
 
         <section>
@@ -167,9 +167,10 @@
             <h2>Local Storage</h2>
             <p>The App stores the following data locally on your device only:</p>
             <ul>
-                <li><strong>Calculations:</strong> your paper tape (the last 100 calculations), notes you add, the three memories and the Replays you save</li>
-                <li><strong>Preferences:</strong> selected theme, keypad mode, converter currencies and units</li>
+                <li><strong>Calculations:</strong> your paper tape (the last 100 calculations), notes you add, the three memories, and the Replays and templates you save</li>
+                <li><strong>Preferences:</strong> selected theme, keypad mode, converter currencies and units, and the last downloaded exchange rates</li>
                 <li><strong>Purchase Status:</strong> record of the in-app purchases you own</li>
+                <li><strong>Review prompt:</strong> the date of first use, a count of successful moments (a Replay shared, a correction applied, a bill reopened, a PDF exported) and the last app version that asked. They only decide when the App may ask iOS to show its rating request; Apple decides whether to show it</li>
             </ul>
             <p>This data never leaves your device unless you decide to share it (see Replay links below), and it is not accessible to us or any third party.</p>
         </section>
@@ -177,17 +178,23 @@
         <section>
             <h2>Replay Links</h2>
             <p>When you tap <em>Share Replay</em>, the App creates a link that contains the bill itself: its title, lines, labels and results. The link is created on your device and is sent only where you choose (Messages, WhatsApp, Mail…). Anyone who receives the link can read it and forward it.</p>
-            <p>The data travels in the part of the link after the <code>#</code> sign. Browsers never send that part to the server, so the page <code>benedettoriba.com/apps/tactile/r</code> that opens the link does not receive your numbers: it recalculates them inside the recipient's browser. The website keeps an anonymous visit count for that page (page path, country and phone/computer type, without cookies and without storing IP addresses or the content of the link).</p>
+            <p>The data travels in the part of the link after the <code>#</code> sign. Browsers never send that part to the server, so the page <code>benedettoriba.com/apps/tactile/r</code> that opens the link does not receive your numbers: it recalculates them inside the recipient's browser. The website keeps an anonymous count for that page: when it is opened (or when a link cannot be read), when the recipient changes a number, and when they tap <em>Open in Tactile</em> or the App Store button. Each count records only the page path, country and phone/computer type, without cookies and without storing IP addresses or the content of the link.</p>
+            <p>If Tactile is installed, the link opens in the App, which reads the bill from the link on the device.</p>
         </section>
 
         <section>
             <h2>Exchange Rates</h2>
-            <p>If you unlock the currency converter, the App downloads the European Central Bank reference rates from <code>api.frankfurter.dev</code> at most every 4 hours. The request contains no personal data or calculations; like any internet request it reveals your IP address to that service. This is the only network request the App makes, apart from Apple's own App Store services for purchases.</p>
+            <p>If you unlock the currency converter, the App downloads the European Central Bank reference rates from <code>api.frankfurter.dev</code> at most every 4 hours. The request contains no personal data or calculations; like any internet request it reveals your IP address to that service. This is the only network request the App makes, apart from Apple's own App Store services for purchases and ratings.</p>
+        </section>
+
+        <section>
+            <h2>Exports</h2>
+            <p>With Replay Pro you can export a Replay as a PDF or a CSV file, and you can share a calculation as an image. These files are created on your device and go only where you send them through the iOS share sheet.</p>
         </section>
 
         <section>
             <h2>In-App Purchases</h2>
-            <p>Tactile Calculator offers optional one-time In-App Purchases (themes, Converter Pro, Replay Pro). There are no subscriptions. These transactions are processed entirely by Apple through the App Store. We do not have access to your payment information, Apple ID, or any financial data.</p>
+            <p>Tactile Calculator offers optional one-time In-App Purchases: themes, the currency and unit converter, Replay Pro, and Tactile Pro, which includes Replay Pro, the converter and every theme. There are no subscriptions. These transactions are processed entirely by Apple through the App Store. We do not have access to your payment information, Apple ID, or any financial data.</p>
             <p>For information about how Apple handles your purchase data, please refer to <a href="https://www.apple.com/legal/privacy/" target="_blank" style="color: var(--accent);">Apple's Privacy Policy</a>.</p>
         </section>
 
